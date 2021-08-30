@@ -1,0 +1,1 @@
+For information about the basics of this project, see the Readme.
